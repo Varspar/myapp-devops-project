@@ -1,0 +1,5 @@
+- hosts: localhost
+  connection: local
+  tasks:
+    - name: Run container
+      command: docker run -d -p 8090:80 myapp:v1
